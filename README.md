@@ -11,6 +11,8 @@
 
   Also available as a **[Web App](https://www.wynd.live)**
 
+  <sub>This is the public showcase for wynd. The app is in active development in a private repository.</sub>
+
 </div>
 
 ---
